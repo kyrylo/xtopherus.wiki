@@ -43,3 +43,15 @@ Example:
 
     <irc_user> !peak
     <Xtopherus> Current peak: 53. The scorer: pry. Registered on: 2013-07-31.
+
+<a name="latestplugin"></a>
+### !latestplugin
+
+Usage: `!latestplugin`
+
+Description: reports the most recently updated Pry plugin.
+
+Example:
+
+    <irc_user> !latestplugin
+    <Xtopherus> pry-debugger by Gopal Patel. I'd send a patch, but my hands doesn't work on it yet. https://github.com/nixme/pry-debugger
