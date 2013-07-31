@@ -31,3 +31,15 @@ Example:
 
     <irc_user> !downloads
     <Xtopherus> Pry was downloaded about 3,083,597 times.
+
+<a name="peak"></a>
+### !peak
+
+Usage: `!peak`
+
+Description: reports the peak number of users seen on the #pry channel (at Freenode).
+
+Example:
+
+    <irc_user> !peak
+    <Xtopherus> Current peak: 53. The scorer: pry. Registered on: 2013-07-31.
