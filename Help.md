@@ -18,7 +18,7 @@ Description: links to this page.
 Example:
 
     <irc_user> !help
-    <Xtopherus> https://github.com/kyrylo/xtopherus/wiki/Help
+    <Xtopherus> irc_user: https://github.com/kyrylo/xtopherus/wiki/Help
 
 <a name="downloads"></a>
 ### !downloads
