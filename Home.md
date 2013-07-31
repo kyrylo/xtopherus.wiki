@@ -1,1 +1,1 @@
-Welcome to the xtopherus wiki!
+* [Help](https://github.com/kyrylo/xtopherus/wiki/Help)
