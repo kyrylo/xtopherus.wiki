@@ -55,3 +55,15 @@ Example:
 
     <irc_user> !latestplugin
     <Xtopherus> pry-debugger by Gopal Patel. I'd send a patch, but my hands doesn't work on it yet. https://github.com/nixme/pry-debugger
+
+<a name="plugin"></a>
+### !plugin
+
+Usage: `!plugin PLUGIN_NAME`
+
+Description: displays brief information about the PLUGIN_NAME and provides a link to its website.
+
+Example:
+
+    <irc_user> !plugin pry-developer_tools
+    <Xtopherus> The Pry Team wrote pry-developer_tools (kisses!). A collection of developer tools for Pry users. https://github.com/pry/pry-developer_tools
