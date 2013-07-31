@@ -79,3 +79,15 @@ Example:
 
     <irc_user> !freshplugin
     <Xtopherus> The youngest of them is pry-hack made by marvelous Matthew Carey. https://github.com/swarley/pry-hack
+
+<a name="topplugin"></a>
+### !topplugin
+
+Usage: `!topplugin`
+
+Description: displays fancy plugin rating (made just for lulz). It’s also known as “Plugin of the week”.
+
+Example:
+
+    <irc_user> !topplugin
+    <Xtopherus> No top plugin yet. I'm collecting some data, so try to wait a few days.
