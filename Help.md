@@ -67,3 +67,15 @@ Example:
 
     <irc_user> !plugin pry-developer_tools
     <Xtopherus> The Pry Team wrote pry-developer_tools (kisses!). A collection of developer tools for Pry users. https://github.com/pry/pry-developer_tools
+
+<a name="freshplugin"></a>
+### !freshplugin
+
+Usage: `!freshplugin`
+
+Description: displays the newest Pry plugin (that is, the most fresh plugin).
+
+Example:
+
+    <irc_user> !freshplugin
+    <Xtopherus> The youngest of them is pry-hack made by marvelous Matthew Carey. https://github.com/swarley/pry-hack
