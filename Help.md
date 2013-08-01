@@ -25,7 +25,7 @@ Example:
 
 Usage: `!downloads`
 
-Description: reports the number of Pry downloads. The result is cached. The cache updates every 30 minutes. 
+Description: reports the number of Pry downloads. The result is cached. The cache updates every 45.000-55.000 downloads. 
 
 Example:
 
