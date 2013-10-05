@@ -11,6 +11,8 @@
 * <a href="#classname">!classname</a>
 * <a href="#question">?foo</a>
 * <a href="#getphrase">!foo</a>
+* <a href="#rem">!rem</a>
+* <a href="#forget">!forget</a>
 
 <a name="help"></a>
 ### !help
@@ -132,6 +134,7 @@ Example:
     <irc_user> ?foo
     <Xtopherus> irc_user: 'foo' is 'bar' (Stored by irc_user on 2013-10-04 at 22:49:05, r0)
 
+<a name="getphrase"></a>
 ### !foo
 
 Usage: `!<foo>
@@ -142,3 +145,27 @@ Example:
 
     <irc_user> !foo
     <Xtopherus> bar
+
+<a name="rem"></a>
+### !rem
+
+Usage: `!rem <foo> = <bar>
+
+Description: remembers a phrase associates with a label.
+
+Example:
+
+    <irc_user> !rem foo = bar
+    <Xtopherus> irc_user: Thank you, sir.
+
+<a name="forget"></a>
+### !forget
+
+Usage: `!forget <foo>
+
+Description: removes a remembered label.
+
+Example:
+
+    <irc_user> !forget foo
+    <Xtopherus> irc_user: Thank you, sir.
