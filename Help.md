@@ -7,6 +7,7 @@
 * <a href="#plugin">!plugin</a>
 * <a href="#freshplugin">!freshplugin</a>
 * <a href="#topplugin">!topplugin</a>
+* <a href="#commit">!commit</a>
 
 <a name="help"></a>
 ### !help
@@ -90,4 +91,16 @@ Description: displays fancy plugin rating (made just for lulz). It’s also know
 Example:
 
     <irc_user> !topplugin
+    <Xtopherus> No top plugin yet. I'm collecting some data, so try to wait a few days.
+
+<a name="commit"></a>
+### !commit
+
+Usage: `!commit`
+
+Description: displays a random commit message.
+
+Example:
+
+    <irc_user> !commit
     <Xtopherus> No top plugin yet. I'm collecting some data, so try to wait a few days.
