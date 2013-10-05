@@ -8,6 +8,9 @@
 * <a href="#freshplugin">!freshplugin</a>
 * <a href="#topplugin">!topplugin</a>
 * <a href="#commit">!commit</a>
+* <a href="#classname">!classname</a>
+* <a href="#question">?foo</a>
+* <a href="#getphrase">!foo</a>
 
 <a name="help"></a>
 ### !help
@@ -104,3 +107,38 @@ Example:
 
     <irc_user> !commit
     <Xtopherus> No top plugin yet. I'm collecting some data, so try to wait a few days.
+
+<a name="classname"></a>
+### !classname
+
+Usage: `!classname`
+
+Description: displays a random class name.
+
+Example:
+
+    <irc_user> !classname
+    <Xtopherus> ReadableStringWriter
+
+<a name="question"></a>
+### ?foo
+
+Usage: `?<phrase>
+
+Description: displays descriptive information about a phrase.
+
+Example:
+
+    <irc_user> ?foo
+    <Xtopherus> irc_user: 'foo' is 'bar' (Stored by irc_user on 2013-10-04 at 22:49:05, r0)
+
+### !foo
+
+Usage: `!<foo>
+
+Description: displays a phrase.
+
+Example:
+
+    <irc_user> !foo
+    <Xtopherus> bar
