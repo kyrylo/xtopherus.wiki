@@ -13,6 +13,10 @@
 * <a href="#getphrase">!foo</a>
 * <a href="#rem">!rem</a>
 * <a href="#forget">!forget</a>
+* <a href="#find">!find</a>
+* <a href="#give">!give</a>
+* <a href="#msg">!msg</a>
+* <a href="#alias">!alias</a>
 
 <a name="help"></a>
 ### !help
@@ -127,7 +131,7 @@ Example:
 
 Usage: `?<phrase>
 
-Description: displays descriptive information about a phrase.
+Description: displays descriptive information about a phrase. Accepts an arbitrary version prefix.
 
 Example:
 
@@ -139,12 +143,21 @@ Example:
 
 Usage: `!<foo>
 
-Description: displays a phrase.
+Description: displays a phrase. Accepts an arbitrary version prefix.
 
 Example:
 
     <irc_user> !foo
     <Xtopherus> bar
+
+Example (with prefix):
+
+    <irc_user>  !rem foo = foo1
+    <Xtopherus> irc_user: Thank you, sir.
+    <irc_user>  !rem foo = foo2
+    <Xtopherus> irc_user: Thank you, sir.
+    <irc_user>  0!foo
+    <Xtopherus> irc_user: foo1
 
 <a name="rem"></a>
 ### !rem
@@ -163,9 +176,57 @@ Example:
 
 Usage: `!forget <foo>
 
-Description: removes a remembered label.
+Description: removes a remembered label. Accepts an arbitrary version prefix.
 
 Example:
 
     <irc_user> !forget foo
+    <Xtopherus> irc_user: Thank you, sir.
+
+<a name="find"></a>
+### !find
+
+Usage: `!find <foo>
+
+Description: finds occurrences of foo in the database.
+
+Example:
+
+    <irc_user> !find foo
+    <Xtopherus> irc_user: Matches for foo: foo1[0], foo2[0], foo3[0], foo[0]
+
+<a name="give"></a>
+### !give
+
+Usage: `!give <irc_user> <rem>
+
+Description: sends a rem directly to the IRC user. Accepts an arbitrary version prefix.
+
+Example:
+
+    <irc_user> !give foouser foo
+    <Xtopherus> foouser: bar
+
+<a name="msg"></a>
+### !msg
+
+Usage: `!msg <irc_user> <rem>
+
+Description: sends a private message with a rem directly to the IRC user. Accepts an arbitrary version prefix.
+
+Example:
+
+    <irc_user> !msg irc_user foo
+    *pm* <Xtopherus> bar
+
+<a name="alias"></a>
+### !alias
+
+Usage: `!alias <foo> => <baz>
+
+Description: aliases foo to baz
+
+Example:
+
+    <irc_user> !alias foo => baz
     <Xtopherus> irc_user: Thank you, sir.
