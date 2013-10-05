@@ -69,7 +69,7 @@ Example:
 <a name="plugin"></a>
 ### !plugin
 
-Usage: `!plugin PLUGIN_NAME`
+Usage: `!plugin <pugin_name>`
 
 Description: displays brief information about the PLUGIN_NAME and provides a link to its website.
 
@@ -129,7 +129,7 @@ Example:
 <a name="question"></a>
 ### ?foo
 
-Usage: `?<phrase>
+Usage: `?<phrase>`
 
 Description: displays descriptive information about a phrase. Accepts an arbitrary version prefix.
 
@@ -141,7 +141,7 @@ Example:
 <a name="getphrase"></a>
 ### !foo
 
-Usage: `!<foo>
+Usage: `!<foo>`
 
 Description: displays a phrase. Accepts an arbitrary version prefix.
 
@@ -162,7 +162,7 @@ Example (with prefix):
 <a name="rem"></a>
 ### !rem
 
-Usage: `!rem <foo> = <bar>
+Usage: `!rem <foo> = <bar>`
 
 Description: remembers a phrase associates with a label.
 
@@ -174,7 +174,7 @@ Example:
 <a name="forget"></a>
 ### !forget
 
-Usage: `!forget <foo>
+Usage: `!forget <foo>`
 
 Description: removes a remembered label. Accepts an arbitrary version prefix.
 
@@ -186,7 +186,7 @@ Example:
 <a name="find"></a>
 ### !find
 
-Usage: `!find <foo>
+Usage: `!find <foo>`
 
 Description: finds occurrences of foo in the database.
 
@@ -198,7 +198,7 @@ Example:
 <a name="give"></a>
 ### !give
 
-Usage: `!give <irc_user> <rem>
+Usage: `!give <irc_user> <rem>`
 
 Description: sends a rem directly to the IRC user. Accepts an arbitrary version prefix.
 
@@ -210,7 +210,7 @@ Example:
 <a name="msg"></a>
 ### !msg
 
-Usage: `!msg <irc_user> <rem>
+Usage: `!msg <irc_user> <rem>`
 
 Description: sends a private message with a rem directly to the IRC user. Accepts an arbitrary version prefix.
 
@@ -222,7 +222,7 @@ Example:
 <a name="alias"></a>
 ### !alias
 
-Usage: `!alias <foo> => <baz>
+Usage: `!alias <foo> => <baz>`
 
 Description: aliases foo to baz
 
