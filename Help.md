@@ -17,6 +17,8 @@
 * <a href="#give">!give</a>
 * <a href="#msg">!msg</a>
 * <a href="#alias">!alias</a>
+* <a href="#possess">!possess</a>
+* <a href="#revoke">!revoke</a>
 
 <a name="help"></a>
 ### !help
@@ -230,3 +232,34 @@ Example:
 
     <irc_user> !alias foo => baz
     <Xtopherus> irc_user: Thank you, sir.
+
+<a name="possess"></a>
+### !possess
+
+Usage: `!possess`
+
+Description: you must write this command as a private message to the bot. Possesses the bot, so you can write messages on behalf of it. 
+
+Example:
+
+    <irc_user> !possess
+    <Xtopherus> Oh, hello! I'm under your control for 300 seconds. Now, write something! Prefix your sentence with an exclamation mark.
+    <irc_user> !Hello, guys.
+
+Xtopherus will post "Hello, guys." on the main channel.
+
+After some time Xtopherus will recover:
+
+    <Xtopherus> What happened? I was unconcious! You used me like a tool! I'm not your marionette. Farewell!
+
+<a name="revoke"></a>
+### !revoke
+
+Usage: `!possess`
+
+Description: you must write this command as a private message to the bot. Revokes the possessed bot early.
+
+Example:
+
+    <irc_user> !revoke
+    <Xtopherus> What happened? I was unconcious! You used me like a tool! I'm not your marionette. Farewell!
