@@ -20,6 +20,7 @@
 * <a href="#possess">!possess</a>
 * <a href="#revoke">!revoke</a>
 * <a href="#protolol">!protolol</a>
+* <a href="#tw">!tw</a>
 
 <a name="help"></a>
 ### !help
@@ -276,3 +277,17 @@ Example:
 
     <irc_user> !protolol
     <Xtopherus> @Lasibian The great thing about HTTP 300 jokes is that you get at least one. #protolol
+
+<a name="tw"></a>
+### !tw
+
+Usage: `!tw`
+
+Description: search Twitter. Displays 3 recent tweets. Excludes retweets. You can also use hashtags.
+
+Example:
+
+    <irc_user> !tw ruby
+    <Xtopherus> @kaybearrz: But I really do hate ruby ..   #bitchrabbit
+    <Xtopherus> @plaxton_ruby: Okay actually Byebye
+    <Xtopherus> @Robb_Comer: Her nose starts to bleed, the most beautiful ruby red
