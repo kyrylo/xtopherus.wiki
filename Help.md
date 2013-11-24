@@ -19,6 +19,7 @@
 * <a href="#alias">!alias</a>
 * <a href="#possess">!possess</a>
 * <a href="#revoke">!revoke</a>
+* <a href="#protolol">!protolol</a>
 
 <a name="help"></a>
 ### !help
@@ -263,3 +264,15 @@ Example:
 
     <irc_user> !revoke
     <Xtopherus> What happened? I was unconcious! You used me like a tool! I'm not your marionette. Farewell!
+
+<a name="protolol"></a>
+### !protolol
+
+Usage: `!protolol`
+
+Description: posts a protolol joke.
+
+Example:
+
+    <irc_user> !protolol
+    <Xtopherus> @Lasibian The great thing about HTTP 300 jokes is that you get at least one. #protolol
