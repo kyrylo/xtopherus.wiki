@@ -21,6 +21,7 @@
 * <a href="#revoke">!revoke</a>
 * <a href="#protolol">!protolol</a>
 * <a href="#tw">!tw</a>
+* <a href="#seen">!seen</a>
 
 <a name="help"></a>
 ### !help
@@ -291,3 +292,16 @@ Example:
     <Xtopherus> @kaybearrz: But I really do hate ruby ..   #bitchrabbit
     <Xtopherus> @plaxton_ruby: Okay actually Byebye
     <Xtopherus> @Robb_Comer: Her nose starts to bleed, the most beautiful ruby red
+
+<a name="seen"></a>
+### !seen
+
+Usage: `!seen <username>`
+
+Description: allows users to ask the bot when the last time it saw a given user. Implemented by https://github.com/bhaberer/cinch-seen
+
+Example:
+
+    <irc_user> !seen other_irc_user  
+    <Xtopherus> irc_user: I last saw other_irc_user 32 seconds ago saying 'bye-bye'
+  
