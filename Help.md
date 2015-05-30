@@ -1,6 +1,7 @@
 ## Table of commands
 
 * <a href="#help">!help</a>
+* <a href="#seen">!seen</a>
 * <a href="#downloads">!downloads</a>
 * <a href="#peak">!peak</a>
 * <a href="#latestplugin">!latestplugin</a>
@@ -46,6 +47,18 @@ Example:
 
     <irc_user> !downloads
     <Xtopherus> Pry was downloaded about 3,083,597 times.
+
+<a name="seen"></a>
+### !seen
+
+Usage: `!seen <username>`
+
+Description: check when the last time the bot saw this user.
+
+Example:
+
+    <irc_user> !seen some_user
+    <Xtopherus> irc_user: I've never seen some_user before, sorry!
 
 <a name="peak"></a>
 ### !peak
