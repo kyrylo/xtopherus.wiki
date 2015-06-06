@@ -1,8 +1,9 @@
 ## Table of commands
 
 * <a href="#help">!help</a>
-* <a href="#seen">!seen</a>
 * <a href="#downloads">!downloads</a>
+* <a href="#seen">!seen</a>
+* <a href="#memo">!memo</a>
 * <a href="#peak">!peak</a>
 * <a href="#latestplugin">!latestplugin</a>
 * <a href="#plugin">!plugin</a>
@@ -59,6 +60,20 @@ Example:
 
     <irc_user> !seen some_user
     <Xtopherus> irc_user: I've never seen some_user before, sorry!
+
+<a name="memo"></a>
+### !memo
+
+Usage: `!memo for <username>: <message>`
+
+Description: makes remember a notice for <username>. When <username>
+joins the channel, posts <message>. If <username> doesn’t join for a
+long time, the memo will be discarded. Supports private memos.
+
+Example:
+
+    <irc_user> !memo for some_user: hello, hi!
+    <irc_user> /msg memo for some_user: hello, hi!
 
 <a name="peak"></a>
 ### !peak
