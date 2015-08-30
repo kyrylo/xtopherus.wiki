@@ -64,7 +64,7 @@ Example:
 <a name="memo"></a>
 ### !memo
 
-Usage: `!memo for <username>: <message>`
+Usage: `!memo for <username>: <message>`, `!memo <username> <message>`
 
 Description: makes remember a notice for <username>. When <username>
 joins the channel, posts <message>. If <username> doesn’t join for a
@@ -74,6 +74,7 @@ Example:
 
     <irc_user> !memo for some_user: hello, hi!
     <irc_user> /msg memo for some_user: hello, hi!
+    <irc_user> !memo some_user hello,hi!
 
 <a name="peak"></a>
 ### !peak
