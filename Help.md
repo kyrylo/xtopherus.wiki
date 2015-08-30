@@ -66,8 +66,8 @@ Example:
 
 Usage: `!memo for <username>: <message>`, `!memo <username> <message>`
 
-Description: makes remember a notice for <username>. When <username>
-joins the channel, posts <message>. If <username> doesn’t join for a
+Description: makes remember a notice for &lt;username&gt;. When &lt;username&gt;
+joins the channel, posts &lt;message&gt;. If &lt;username&gt; doesn’t join for a
 long time, the memo will be discarded. Supports private memos.
 
 Example:
